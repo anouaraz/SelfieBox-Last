@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 3%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 3%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 326 100% 60%; /* Pink */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 326 100% 60%; /* Pink */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 326 100% 60%; /* Pink */
+    --input: 0 0% 10%;
+    --ring: 326 100% 60%; /* Pink */
+    --radius: 0.5rem;
+
+    /* Sidebar specific variables (Admin - Pink) */
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 326 100% 60%; /* Pink */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 326 100% 20%; /* Darker Pink */
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 326 100% 20%; /* Darker Pink */
+    --sidebar-ring: 326 100% 60%; /* Pink */
+  }
+
+  /* Technician Theme (Green) */
+  [data-theme="technician"] {
+    --primary: 142 76% 36%; /* Green */
+    --primary-foreground: 0 0% 100%;
+    --accent: 142 76% 36%; /* Green */
+    --accent-foreground: 0 0% 100%;
+    --border: 142 76% 36%; /* Green */
+    --ring: 142 76% 36%; /* Green */
+
+    /* Sidebar specific variables (Technician - Green) */
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 142 76% 36%; /* Green */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 76% 15%; /* Darker Green */
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 142 76% 15%; /* Darker Green */
+    --sidebar-ring: 142 76% 36%; /* Green */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
